@@ -1,0 +1,31 @@
+<div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+        <b>Pre-fill</b>
+        <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+        <div class="flex-container flexnowrap">
+            <label class="checkbox_label" for="prefill_enabled">
+                <input type="checkbox" id="prefill_enabled" class="checkbox">
+                <span>Pre-fill 활성화</span>
+            </label>
+        </div>
+        <br>
+        <div class="">
+            <div><label for="prefill_prompt_text" class="flex1">Pre-fill 프롬프트</label></div>
+            <textarea id="prefill_prompt_text" class="text_pole textarea_compact" rows="8" placeholder="Pre-fill 프롬프트를 입력하세요..."></textarea>
+        </div>
+        <br>
+        <div class="flex-container flexnowrap">
+            <label for="prefill_prompt_depth" class="flex1">삽입 위치 (Depth)</label>
+            <input id="prefill_prompt_depth" class="text_pole widthUnset" type="number" min="0" max="100" value="0" title="0: Chat History 끝에 삽입, >0: 끝에서부터 N번째 위치에 삽입">
+        </div>
+        <div class="flex-container flexnowrap">
+            <button id="prefill_reset_prompt" class="menu_button" title="기본 프롬프트로 초기화">
+                <i class="fa-solid fa-refresh"></i>
+                <span>기본값으로 초기화</span>
+            </button>
+        </div>
+    </div>
+</div>
+

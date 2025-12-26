@@ -1,0 +1,12 @@
+{
+    "display_name": "Pre-fill",
+    "loading_order": 9,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Pre-fill Extension",
+    "version": "1.0.0",
+    "homePage": ""
+}
+
